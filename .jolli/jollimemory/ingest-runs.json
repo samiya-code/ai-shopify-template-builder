@@ -22,5 +22,29 @@
 		"routeCalls": 1,
 		"reconcileCalls": 1,
 		"topicFailures": []
+	},
+	{
+		"startedAt": "2026-08-07T16:05:18.817Z",
+		"durationMs": 9530,
+		"triggeredBy": "post-commit",
+		"outcome": "OK",
+		"batches": 1,
+		"ingested": 1,
+		"touchedSlugs": 1,
+		"routeCalls": 1,
+		"reconcileCalls": 1,
+		"topicFailures": []
+	},
+	{
+		"startedAt": "2026-08-07T16:09:00.683Z",
+		"durationMs": 4992,
+		"triggeredBy": "manual",
+		"outcome": "OK",
+		"batches": 1,
+		"ingested": 2,
+		"touchedSlugs": 0,
+		"routeCalls": 1,
+		"reconcileCalls": 0,
+		"topicFailures": []
 	}
 ]

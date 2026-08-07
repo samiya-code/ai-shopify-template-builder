@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const featureCards = [
   {
     title: "Instant structure",
@@ -49,8 +51,8 @@ export default function Home() {
       <div className="mx-auto flex max-w-7xl flex-col px-6 py-6 sm:px-8 lg:px-10">
         <header className="flex items-center justify-between rounded-full border border-slate-200/80 bg-white/75 px-4 py-3 shadow-[0_10px_40px_rgba(15,23,42,0.06)] backdrop-blur">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-indigo-600 text-sm font-semibold text-white">
-              SB
+            <div className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-full bg-slate-900 p-1">
+              <Image src="/app-logo.svg" alt="App logo" width={44} height={44} className="h-full w-full rounded-full" />
             </div>
             <div>
               <p className="text-sm font-semibold text-slate-900">Shopify Builder</p>
@@ -79,27 +81,28 @@ export default function Home() {
         <main className="mt-8 space-y-8">
           <section className="grid gap-8 rounded-[2rem] border border-slate-200/80 bg-white/80 p-8 shadow-[0_24px_80px_rgba(15,23,42,0.09)] backdrop-blur lg:grid-cols-[1.1fr_0.9fr] lg:p-12">
             <div className="flex flex-col justify-center">
-              <span className="mb-4 inline-flex w-fit items-center rounded-full border border-indigo-200 bg-indigo-50 px-3 py-1 text-sm font-medium text-indigo-700">
+              <div className="mb-4 flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-700">
+                <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
                 New design system for fast-moving teams
-              </span>
+              </div>
               <h1 className="max-w-2xl text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">
-                Turn product ideas into polished Shopify storefronts in hours.
+                Build and refine Shopify storefronts with a clearer creative workflow.
               </h1>
               <p className="mt-5 max-w-xl text-lg leading-8 text-slate-600">
-                Blend strategy, content, and code into one clear workflow with a calm, modern experience designed for creative teams.
+                Launch polished product stories faster with AI-assisted planning, responsive sections, and export-ready output built for modern commerce.
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a
                   href="#launch"
-                  className="rounded-full bg-indigo-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-indigo-500"
+                  className="rounded-full bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-700"
                 >
-                  Create your first concept
+                  Start building
                 </a>
                 <a
                   href="#features"
                   className="rounded-full border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:border-slate-400 hover:bg-slate-50"
                 >
-                  Explore the system
+                  See the system
                 </a>
               </div>
               <div className="mt-8 flex flex-wrap gap-4">
@@ -114,33 +117,36 @@ export default function Home() {
 
             <div className="rounded-[1.75rem] border border-slate-200 bg-slate-950 p-5 text-white shadow-2xl">
               <div className="rounded-[1.25rem] border border-white/10 bg-white/10 p-4">
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-3">
                   <div>
-                    <p className="text-sm text-slate-300">Live workspace</p>
-                    <p className="mt-1 text-xl font-semibold">Summer campaign storefront</p>
+                    <p className="text-sm text-slate-300">Live storefront</p>
+                    <p className="mt-1 text-xl font-semibold">Summer collection concept</p>
                   </div>
-                  <span className="rounded-full bg-emerald-400/20 px-3 py-1 text-sm font-medium text-emerald-300">
-                    Ready to review
-                  </span>
+                  <div className="flex items-center gap-2 rounded-full border border-white/10 bg-white/10 px-3 py-2 text-sm font-medium text-slate-100">
+                    <Image src="/shopify-logo.svg" alt="Shopify logo" width={20} height={20} />
+                    Shopify-ready
+                  </div>
                 </div>
                 <div className="mt-6 space-y-3">
                   <div className="rounded-2xl bg-white/10 p-4">
                     <div className="flex items-center gap-3">
-                      <div className="h-10 w-10 rounded-full bg-indigo-500" />
+                      <div className="flex h-10 w-10 items-center justify-center rounded-full bg-indigo-500">
+                        <Image src="/app-logo.svg" alt="App logo" width={24} height={24} />
+                      </div>
                       <div>
-                        <p className="font-medium">Hero section</p>
-                        <p className="text-sm text-slate-300">Bold headline and clear CTA</p>
+                        <p className="font-medium">Hero experience</p>
+                        <p className="text-sm text-slate-300">Bold narrative and clear conversion path</p>
                       </div>
                     </div>
                   </div>
                   <div className="grid gap-3 sm:grid-cols-2">
                     <div className="rounded-2xl bg-slate-900/70 p-4">
-                      <p className="text-sm text-slate-400">Collection preview</p>
-                      <p className="mt-2 font-medium">Flexible cards</p>
+                      <p className="text-sm text-slate-400">Section system</p>
+                      <p className="mt-2 font-medium">Reusable and editable</p>
                     </div>
                     <div className="rounded-2xl bg-slate-900/70 p-4">
-                      <p className="text-sm text-slate-400">Content tone</p>
-                      <p className="mt-2 font-medium">Confident and premium</p>
+                      <p className="text-sm text-slate-400">Export flow</p>
+                      <p className="mt-2 font-medium">Theme files in one step</p>
                     </div>
                   </div>
                 </div>
