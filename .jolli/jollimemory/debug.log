@@ -662,3 +662,128 @@
 [2026-08-07T16:23:09.514Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
 [2026-08-07T16:24:09.515Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
 [2026-08-07T16:25:09.525Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T16:26:15.587Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook started (source: ) ===
+[2026-08-07T16:26:15.704Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook finished ===
+[2026-08-07T16:26:46.614Z] INFO  [PrePushHook] [trace=75af6d67a55fdc90a5f6ca20895fea9f] pre-push hook: remote=origin budget=3000ms
+[2026-08-07T17:15:04.106Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook started (source: message) ===
+[2026-08-07T17:15:04.191Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook finished ===
+[2026-08-07T17:15:04.835Z] INFO  [PostCommitHook] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Detected operation: commit
+[2026-08-07T17:15:04.952Z] INFO  [PostCommitHook] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Enqueued: type=commit hash=4a9cff63
+[2026-08-07T17:15:04.952Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Launching background worker
+[2026-08-07T17:15:04.960Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Background worker spawned (PID: 10472)
+[2026-08-07T17:15:05.337Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] === Queue worker started === node=26.5.1 kind=vscode-plugin source=vscode pkgVer=0.99.10 cliVer=0.99.10 dist=c:\Users\my\.vscode\extensions\jolli.jollimemory-vscode-0.99.10\dist
+[2026-08-07T17:15:05.342Z] INFO  [StorageFactory] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] StorageFactory.create: storageMode=dual-write, projectPath=C:\Users\my\ai-shopify-template-builder
+[2026-08-07T17:15:05.865Z] INFO  [StorageFactory] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T17:15:05.869Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Processing queue entry: type=commit hash=4a9cff63
+[2026-08-07T17:15:05.927Z] INFO  [GitOps] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Commit 4a9cff63: Update ingest cooldown timestamp, add new ingest runs, and e
+[2026-08-07T17:15:05.927Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Commit: 4a9cff63 - Update ingest cooldown timestamp, add new ingest runs, and enhance push pending structure (51ms)
+[2026-08-07T17:15:05.938Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Discovered 2 Codex session(s)
+[2026-08-07T17:15:05.949Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Discovered 3 Copilot Chat session(s)
+[2026-08-07T17:15:06.260Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Git diff: 9 files changed, +308 -28 (230ms)
+[2026-08-07T17:15:07.933Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Prompt blocks: plans=0 notes=0 references=0 (+0 track-only archived, not prompted) (AI soft-excluded 0)
+[2026-08-07T17:15:07.936Z] INFO  [Summarizer] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Generating summary for commit 4a9cff63
+[2026-08-07T17:15:07.936Z] INFO  [Summarizer] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Context: transcript=0, files=9, lines=308+28
+[2026-08-07T17:15:07.936Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] LLM call: action=summarize source=jolli-proxy
+[2026-08-07T17:15:07.937Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM call: action=summarize url=https://jolli.ai/api/push/llm/complete
+[2026-08-07T17:15:12.346Z] INFO  [PrePushHook] [trace=000fbca6bb325673c043705b4a30fad9] pre-push hook: remote=origin budget=3000ms
+[2026-08-07T17:15:12.453Z] INFO  [PushPendingStore] [trace=000fbca6bb325673c043705b4a30fad9] Enqueued 1 new push-pending entries (branch=1,Agent.md-and-design-system-setup)
+[2026-08-07T17:15:12.455Z] INFO  [PrePushHook] [trace=000fbca6bb325673c043705b4a30fad9] pre-push: recorded 1 commit(s) across 1 pushed ref(s)
+[2026-08-07T17:15:12.500Z] INFO  [PrePushHook] [trace=000fbca6bb325673c043705b4a30fad9] pre-push: starting inline sync — 2841ms of budget remaining
+[2026-08-07T17:15:12.502Z] INFO  [PushExecutor] [trace=000fbca6bb325673c043705b4a30fad9] processPrePushInline: 1 commit(s) in this push, 5 pending entr(ies) on disk
+[2026-08-07T17:15:12.555Z] INFO  [PushExecutor] [trace=000fbca6bb325673c043705b4a30fad9] processPrePushInline: claimed 1/1 candidate(s)
+[2026-08-07T17:15:12.556Z] INFO  [StorageFactory] [trace=000fbca6bb325673c043705b4a30fad9] StorageFactory.create: storageMode=dual-write, projectPath=C:\Users\my\ai-shopify-template-builder
+[2026-08-07T17:15:12.732Z] INFO  [StorageFactory] [trace=000fbca6bb325673c043705b4a30fad9] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T17:15:12.945Z] INFO  [PushExecutor] [trace=000fbca6bb325673c043705b4a30fad9] processPrePushInline: triage — withMemory=0 generating=1 mergedChildren=0
+[2026-08-07T17:15:12.946Z] INFO  [PrePushHook] [trace=000fbca6bb325673c043705b4a30fad9] pre-push: inline sync done — pushed=0 failed=0 noMemory=1 notAttempted=0 children=0 (no candidates with memory)
+[2026-08-07T17:15:20.564Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM response: action=summarize latency=12622ms
+[2026-08-07T17:15:20.567Z] INFO  [Summarizer] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Parsed 1 topic(s) from delimited text format
+[2026-08-07T17:15:20.567Z] INFO  [Summarizer] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Summary parsed: 1 topic(s), response length: 2144 chars
+[2026-08-07T17:15:20.567Z] INFO  [Summarizer] [trace=bf1459c88176ff56f57d4e79fd4c9b6b]   Topic 1: Replace default Next.js starter homepage with Shopify Builder landing page
+[2026-08-07T17:15:20.567Z] INFO  [Summarizer] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Recap (505 chars): The homepage received a visual refresh centered on custom branding. The header now displays a dedicated app logo instead
+[2026-08-07T17:15:20.568Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] API summary generated (12.6s)
+[2026-08-07T17:15:20.571Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Plan registry scan: found 0 uncommitted slug(s) on 1,Agent.md-and-design-system-setup: []
+[2026-08-07T17:15:20.572Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Plan association: detected 0 slug(s) from transcripts: []
+[2026-08-07T17:15:20.573Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Note registry scan: found 0 uncommitted note(s) on 1,Agent.md-and-design-system-setup: []
+[2026-08-07T17:15:20.573Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Note association: detected 0 note(s): []
+[2026-08-07T17:15:20.574Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Reference association: detected 0 ref(s) for branch 1,Agent.md-and-design-system-setup
+[2026-08-07T17:15:20.582Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Summary built for 4a9cff63: recap=yes, topics=1, plans=absent, notes=absent, references=absent
+[2026-08-07T17:15:21.000Z] INFO  [GitOps] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-08-07T17:15:21.044Z] INFO  [MetadataManager] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Manifest updated: 1,Agent.md-and-design-system-setup/update-ingest-cooldown-timestamp-add-new-ingest-ru-4a9cff63.md (commit)
+[2026-08-07T17:15:21.044Z] INFO  [FolderStorage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Markdown generated: 1,Agent.md-and-design-system-setup/update-ingest-cooldown-timestamp-add-new-ingest-ru-4a9cff63.md
+[2026-08-07T17:15:21.047Z] INFO  [FolderStorage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Wrote 3 files, deleted 0 (Add summary for 4a9cff63: Update ingest cooldown timestamp, add new ingest r)
+[2026-08-07T17:15:21.047Z] INFO  [SummaryStore] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Summary stored successfully for commit 4a9cff63
+[2026-08-07T17:15:21.048Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Summary stored successfully for commit 4a9cff63 (466ms, 0 plans, 0 notes, 0 references)
+[2026-08-07T17:15:21.049Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] === Pipeline completed in 15.2s ===
+[2026-08-07T17:15:21.049Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] === Summary content (1 topics) ===
+[2026-08-07T17:15:21.049Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Topic: Replace default Next.js starter homepage with Shopify Builder landing page
+[2026-08-07T17:15:21.049Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b]   Trigger:   The project's homepage was still showing the generic placeholder content and branding left over from initially scaffolding the app, rather than a page that reflected the actual product.
+[2026-08-07T17:15:21.049Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b]   Response:  - Rebuilt the homepage layout with a header featuring a new app logo, a hero section with an updated headline and call-to-action buttons, and a live workspace preview panel showing hero, section system, and export flow highlights.
+- Added two new logo image assets (app logo and Shopify logo) to the public folder and wired them into the header, hero preview card, and a new "Shopify-ready" badge using the Image component.
+- Updated hero copy and status indicators, replacing a static "Ready to review" badge with a green dot indicator and adjusting call-to-action button styling from indigo to a darker slate tone.
+[2026-08-07T17:15:21.049Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b]   Decisions: - **Custom logo branding over placeholder initials**: The header and preview panels now use dedicated logo artwork instead of a plain text initials badge, giving the app a more polished, product-specific identity.
+- **Shopify-ready badge over open-ended "ready to review" status**: The workspace preview was updated to explicitly signal Shopify compatibility rather than a generic review status, better communicating the product's specific value proposition.
+[2026-08-07T17:15:21.091Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Processed 1 queue entries
+[2026-08-07T17:15:21.095Z] INFO  [SessionTracker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Enqueued queue operation: type=ingest tag=ingest file=1786122921093-00000001-f7b1bf97-ingest.json
+[2026-08-07T17:15:21.096Z] INFO  [PushExecutor] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Post-queue push trigger: scheduling drain for 1 newly generated summar(ies)
+[2026-08-07T17:15:21.100Z] INFO  [PushExecutor] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] processPushPending(post-queue): 5 pending entr(ies) (filtered to 1 hash(es))
+[2026-08-07T17:15:21.104Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] === Queue worker finished ===
+[2026-08-07T17:15:21.112Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Processing queue entry: type=ingest triggeredBy=post-commit
+[2026-08-07T17:15:21.295Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] LLM call: action=route source=jolli-proxy
+[2026-08-07T17:15:21.296Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM call: action=route url=https://jolli.ai/api/push/llm/complete
+[2026-08-07T17:15:21.398Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-08-07T17:15:21.398Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-08-07T17:15:21.398Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-08-07T17:15:21.399Z] INFO  [skills] detectSkills found 0 active (0 in registry)
+[2026-08-07T17:15:21.456Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T17:15:21.630Z] INFO  [SidebarWebviewProvider] pushMemories: 6 item(s)
+[2026-08-07T17:15:22.811Z] INFO  [PushExecutor] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] processPushPending(post-queue): claimed 1/1 candidate(s)
+[2026-08-07T17:15:23.280Z] INFO  [PushExecutor] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] processPushPending(post-queue): triage — withMemory=1 noMemory=0 mergedChildren=0
+[2026-08-07T17:15:23.361Z] INFO  [SidebarWebviewProvider] pushCommits: 2 item(s), mode=multi
+[2026-08-07T17:15:23.903Z] INFO  [PushExecutor] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] processPushPending(post-queue): pushing 1 commit(s)
+[2026-08-07T17:15:24.808Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM response: action=route latency=3511ms
+[2026-08-07T17:15:24.810Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] LLM call: action=reconcile source=jolli-proxy
+[2026-08-07T17:15:24.810Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM call: action=reconcile url=https://jolli.ai/api/push/llm/complete
+[2026-08-07T17:15:25.099Z] INFO  [GitOps] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-08-07T17:15:25.107Z] INFO  [MetadataManager] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Manifest updated: 1,Agent.md-and-design-system-setup/update-ingest-cooldown-timestamp-add-new-ingest-ru-4a9cff63.md (commit)
+[2026-08-07T17:15:25.107Z] INFO  [FolderStorage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Markdown generated: 1,Agent.md-and-design-system-setup/update-ingest-cooldown-timestamp-add-new-ingest-ru-4a9cff63.md
+[2026-08-07T17:15:25.109Z] INFO  [FolderStorage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Wrote 3 files, deleted 0 (Overwrite summary for 4a9cff63: Update ingest cooldown timestamp, add new ingest r)
+[2026-08-07T17:15:25.109Z] INFO  [SummaryStore] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Summary stored successfully for commit 4a9cff63
+[2026-08-07T17:15:25.111Z] INFO  [PushExecutor] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] processPushPending(post-queue): write-back — writtenBack=1 childSkipped=0 cleanupPending=0 writeBackFailed=0
+[2026-08-07T17:15:25.151Z] INFO  [PushExecutor] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] processPushPending(post-queue): pushed=1 failed=0
+[2026-08-07T17:15:35.636Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM response: action=reconcile latency=10823ms
+[2026-08-07T17:15:35.643Z] WARN  [ReconciledPage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] reconcile echoed slug ingest-pipeline-cooldown-and-push-pendin, keeping authoritative ingest-pipeline-runs
+[2026-08-07T17:15:35.912Z] INFO  [GitOps] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-08-07T17:15:35.914Z] INFO  [FolderStorage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Wrote 1 files, deleted 0 (Update topic page ingest-pipeline-runs)
+[2026-08-07T17:15:36.150Z] INFO  [GitOps] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-08-07T17:15:36.152Z] INFO  [FolderStorage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Wrote 1 files, deleted 0 (Update topic KB index (3 topics))
+[2026-08-07T17:15:36.399Z] INFO  [GitOps] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-08-07T17:15:36.401Z] INFO  [FolderStorage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Wrote 1 files, deleted 0 (Update topic KB processed-source set)
+[2026-08-07T17:15:36.442Z] INFO  [Installer] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Checking Jolli Memory status
+[2026-08-07T17:15:36.580Z] INFO  [StorageFactory] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] StorageFactory.create: storageMode=dual-write, projectPath=C:\Users\my\ai-shopify-template-builder
+[2026-08-07T17:15:36.707Z] INFO  [StorageFactory] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T17:15:36.883Z] INFO  [Installer] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=5, summaries=6, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T17:15:36.889Z] INFO  [QueueWorker] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Ingest drained: 1 batches, 1 sources, held=[] (post-commit)
+[2026-08-07T17:15:37.036Z] INFO  [MetadataManager] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Manifest unregistered 3 entries of type=wiki
+[2026-08-07T17:15:37.042Z] INFO  [MetadataManager] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Manifest updated: _wiki/topic--jolli-memory-integration.md (wiki)
+[2026-08-07T17:15:37.046Z] INFO  [MetadataManager] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Manifest updated: _wiki/topic--onboarding-agents-docs.md (wiki)
+[2026-08-07T17:15:37.048Z] INFO  [MetadataManager] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Manifest updated: _wiki/topic--ingest-pipeline-runs.md (wiki)
+[2026-08-07T17:15:37.051Z] INFO  [MetadataManager] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Manifest updated: _wiki/_index.md (wiki)
+[2026-08-07T17:15:37.051Z] INFO  [FolderStorage] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Topic-KB wiki regenerated: 3 topics under C:\Users\my\Documents\jolli\ai-shopify-template-builder\_wiki
+[2026-08-07T17:15:37.059Z] INFO  [GraphBuilder] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Building knowledge graph incrementally for C:\Users\my\Documents\jolli\ai-shopify-template-builder: 0 dirty, 1 new, 0 deleted, 2 clean
+[2026-08-07T17:15:37.060Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] LLM call: action=graph-units source=jolli-proxy
+[2026-08-07T17:15:37.060Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
+[2026-08-07T17:15:40.492Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T17:15:40.493Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-08-07T17:15:40.493Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-08-07T17:15:40.493Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-08-07T17:15:40.493Z] INFO  [skills] detectSkills found 0 active (0 in registry)
+[2026-08-07T17:15:42.682Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM response: action=graph-units latency=5615ms
+[2026-08-07T17:15:42.695Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] LLM call: action=graph-categories-delta source=jolli-proxy
+[2026-08-07T17:15:42.696Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM call: action=graph-categories-delta url=https://jolli.ai/api/push/llm/complete
+[2026-08-07T17:15:43.134Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=5, summaries=6, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T17:15:43.387Z] INFO  [SidebarWebviewProvider] pushCommits: 0 item(s), mode=empty
+[2026-08-07T17:15:46.312Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM response: action=graph-categories-delta latency=3616ms
+[2026-08-07T17:15:46.313Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] LLM call: action=graph-edges source=jolli-proxy
+[2026-08-07T17:15:46.313Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM call: action=graph-edges url=https://jolli.ai/api/push/llm/complete
+[2026-08-07T17:15:54.720Z] INFO  [LlmClient] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Proxy LLM response: action=graph-edges latency=8406ms
+[2026-08-07T17:15:54.732Z] INFO  [GraphBuilder] [trace=bf1459c88176ff56f57d4e79fd4c9b6b] Knowledge graph built (incremental): 2 categories, 3 topics, 10 units, 6 edges in 17676ms -> C:\Users\my\Documents\jolli\ai-shopify-template-builder\.jolli\graph\graph.json
