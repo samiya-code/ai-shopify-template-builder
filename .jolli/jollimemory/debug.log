@@ -1,0 +1,216 @@
+[2026-08-07T12:24:50.561Z] INFO  [SessionTracker] Config saved to C:\Users\my\.jolli\jollimemory
+[2026-08-07T12:24:50.584Z] INFO  [SessionTracker] Config saved to C:\Users\my\.jolli\jollimemory
+[2026-08-07T12:24:50.962Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\my\ai-shopify-template-builder
+[2026-08-07T12:24:53.784Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T12:24:53.837Z] INFO  [bridge] Own dist-paths/vscode missing, stale, or pointing elsewhere — re-enabling
+[2026-08-07T12:24:53.837Z] INFO  [bridge] enable() called
+[2026-08-07T12:24:54.082Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\my\ai-shopify-template-builder
+[2026-08-07T12:24:56.380Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T12:24:56.392Z] INFO  [Installer] Installing Jolli Memory hooks
+[2026-08-07T12:24:56.716Z] INFO  [DispatchScripts] Wrote resolve-dist-path, run-hook, and run-cli scripts to C:\Users\my\.jolli\jollimemory
+[2026-08-07T12:24:56.719Z] INFO  [DistPathWriter] Wrote dist-paths/vscode (version=0.99.10, distDir=c:\Users\my\.vscode\extensions\jolli.jollimemory-vscode-0.99.10\dist)
+[2026-08-07T12:24:56.739Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 2) to C:\Users\my\ai-shopify-template-builder\.agents\skills\jolli-recall\SKILL.md
+[2026-08-07T12:24:56.744Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 2) to C:\Users\my\ai-shopify-template-builder\.agents\skills\jolli-search\SKILL.md
+[2026-08-07T12:24:56.748Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 5) to C:\Users\my\ai-shopify-template-builder\.agents\skills\jolli-local-run\SKILL.md
+[2026-08-07T12:24:56.752Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 4) to C:\Users\my\ai-shopify-template-builder\.agents\skills\jolli-remote-run\SKILL.md
+[2026-08-07T12:24:56.761Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 6) to C:\Users\my\ai-shopify-template-builder\.agents\skills\jolli\SKILL.md
+[2026-08-07T12:24:57.355Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T12:24:57.358Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-08-07T12:24:57.358Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-08-07T12:24:57.359Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-08-07T12:24:57.359Z] INFO  [skills] detectSkills found 0 active (0 in registry)
+[2026-08-07T12:24:57.383Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-08-07T12:24:57.383Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-08-07T12:25:00.430Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, worktreeHooks=false, sessions=4, summaries=0, codex=true/undefined, gemini=false/undefined, enabledWorktrees=0, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=true, cline=false/undefined
+[2026-08-07T12:25:02.642Z] INFO  [GitExclude] Updated C:\Users\my\ai-shopify-template-builder\.git\info\exclude with 7 Jolli skill exclude paths
+[2026-08-07T12:25:02.645Z] INFO  [McpRegistration] Registered MCP server in C:\Users\my\ai-shopify-template-builder\.mcp.json
+[2026-08-07T12:25:02.652Z] INFO  [CodexTomlWriter] Registered Codex MCP server in C:\Users\my\.codex\config.toml
+[2026-08-07T12:25:02.695Z] INFO  [JsonMcpWriter] Registered MCP server in C:\Users\my\AppData\Roaming\Code\User\mcp.json
+[2026-08-07T12:25:02.702Z] INFO  [GitHookInstaller] Git post-commit hook installed
+[2026-08-07T12:25:02.707Z] INFO  [GitHookInstaller] Git post-rewrite hook installed
+[2026-08-07T12:25:02.727Z] INFO  [GitHookInstaller] Git prepare-commit-msg hook installed
+[2026-08-07T12:25:02.740Z] INFO  [GitHookInstaller] Git post-merge hook installed
+[2026-08-07T12:25:02.773Z] INFO  [GitHookInstaller] Git pre-push hook installed
+[2026-08-07T12:25:02.825Z] INFO  [SessionTracker] Config saved to C:\Users\my\.jolli\jollimemory
+[2026-08-07T12:25:02.825Z] INFO  [Installer] Codex detected — enabled Codex session discovery
+[2026-08-07T12:25:02.829Z] INFO  [SessionTracker] Config saved to C:\Users\my\.jolli\jollimemory
+[2026-08-07T12:25:02.830Z] INFO  [Installer] GitHub Copilot detected (CLI=false, Chat=true) — enabled session discovery
+[2026-08-07T12:25:02.831Z] INFO  [Installer] Skipping v5 migration on vscode-extension source — Extension.ts owns it with UI
+[2026-08-07T12:25:02.831Z] INFO  [Installer] Installation complete
+[2026-08-07T12:25:02.832Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T12:25:03.079Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"50c8e53b","author":"samiya mahmud"}
+[2026-08-07T12:25:08.850Z] WARN  [ReadStorageResolver] createReadStorage: folder lacks index.json — falling back to orphan branch (migration incomplete, or folder wiped)
+[2026-08-07T12:25:23.520Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, worktreeHooks=false, sessions=4, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T12:25:24.116Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=4, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T12:25:24.117Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T12:25:24.466Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-08-07T12:25:24.466Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T12:25:27.789Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=4, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T12:25:28.167Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=4, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T12:25:28.168Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T12:25:28.186Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\my\ai-shopify-template-builder
+[2026-08-07T12:25:30.309Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T12:25:31.328Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=4, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T12:26:40.122Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-08-07T12:26:40.241Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 2 advanced
+[2026-08-07T12:26:40.318Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-08-07T12:26:40.320Z] INFO  [SidebarWebviewProvider] pushCommits: 1 item(s), mode=merged
+[2026-08-07T12:26:40.818Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"50c8e53b","author":"samiya mahmud"}
+[2026-08-07T12:27:39.913Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:27:45.076Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:27:45.081Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:28:07.634Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:28:07.637Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:28:24.283Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:28:24.290Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:28:28.641Z] INFO  [AuthService] openExternal returned false (user picked Copy or Cancel); preserving nonce for %d ms 300000
+[2026-08-07T12:28:28.742Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:28:28.744Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:28:30.713Z] INFO  [AuthService] openExternal returned false (user picked Copy or Cancel); preserving nonce for %d ms 300000
+[2026-08-07T12:28:39.941Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:28:48.947Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:28:48.950Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:29:07.707Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-08-07T12:29:07.718Z] INFO  [SidebarWebviewProvider] pushCommits: 1 item(s), mode=merged
+[2026-08-07T12:29:07.756Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:29:08.186Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"50c8e53b","author":"samiya mahmud"}
+[2026-08-07T12:29:39.989Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:30:21.342Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:30:21.345Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:30:39.969Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:31:39.953Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:32:39.944Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:33:39.929Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:34:39.980Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:35:39.973Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:36:34.086Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:36:34.091Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:36:40.009Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:37:39.997Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:38:40.003Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:39:00.485Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:39:00.490Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:39:05.965Z] INFO  [AuthService] openExternal returned false (user picked Copy or Cancel); preserving nonce for %d ms 300000
+[2026-08-07T12:39:07.545Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:39:07.551Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:39:09.368Z] INFO  [AuthService] openExternal returned false (user picked Copy or Cancel); preserving nonce for %d ms 300000
+[2026-08-07T12:39:40.030Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:40:12.284Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:40:12.287Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:40:37.946Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:40:37.949Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:40:40.038Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:41:39.988Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:41:47.292Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-08-07T12:41:47.303Z] INFO  [SidebarWebviewProvider] pushCommits: 1 item(s), mode=merged
+[2026-08-07T12:41:47.344Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:41:47.764Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"50c8e53b","author":"samiya mahmud"}
+[2026-08-07T12:41:49.572Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:41:49.576Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:42:40.062Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:43:22.220Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-08-07T12:43:22.231Z] INFO  [SidebarWebviewProvider] pushCommits: 1 item(s), mode=merged
+[2026-08-07T12:43:22.271Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:43:22.730Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"50c8e53b","author":"samiya mahmud"}
+[2026-08-07T12:43:24.261Z] INFO  [cmd] signIn invoked
+[2026-08-07T12:43:24.263Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T12:43:40.084Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:44:40.041Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:45:40.060Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:46:40.056Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:47:40.058Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:48:40.063Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:49:40.080Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:50:40.075Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:51:40.096Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:52:40.090Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:53:40.092Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:54:40.091Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:55:40.104Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:56:40.106Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:57:40.113Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:58:40.128Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T12:59:40.367Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T13:00:40.137Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T13:01:40.126Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T13:02:20.482Z] INFO  [cmd] signIn invoked
+[2026-08-07T13:02:20.488Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T13:02:40.179Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T13:03:40.133Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T13:04:40.141Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T13:05:40.155Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T13:06:45.541Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T14:52:22.569Z] INFO  [activate] Activating JolliMemory extension {"workspaceRoot":"c:\\Users\\my\\ai-shopify-template-builder","extensionPath":"c:\\Users\\my\\.vscode\\extensions\\jolli.jollimemory-vscode-0.99.10"}
+[2026-08-07T14:52:23.816Z] INFO  [initialLoad] Loading all panels
+[2026-08-07T14:53:05.552Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-08-07T14:53:05.553Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-08-07T14:53:05.553Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-08-07T14:53:05.553Z] INFO  [skills] detectSkills found 0 active (0 in registry)
+[2026-08-07T14:53:08.806Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\my\ai-shopify-template-builder
+[2026-08-07T14:53:09.219Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T14:53:09.230Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T14:53:09.231Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T14:53:12.728Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\my\ai-shopify-template-builder
+[2026-08-07T14:53:13.546Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T14:53:14.354Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\my\ai-shopify-template-builder
+[2026-08-07T14:53:15.519Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T14:53:17.073Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-08-07T14:53:17.073Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-08-07T14:53:18.259Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"50c8e53b","author":"samiya mahmud"}
+[2026-08-07T14:53:20.183Z] WARN  [ReadStorageResolver] createReadStorage: folder lacks index.json — falling back to orphan branch (migration incomplete, or folder wiped)
+[2026-08-07T14:53:22.506Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=5, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T14:53:22.525Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-08-07T14:53:22.525Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T14:53:22.613Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=5, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T14:53:22.689Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T14:53:23.657Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=5, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T14:53:24.056Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=5, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T14:53:24.061Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T14:53:24.070Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\my\ai-shopify-template-builder
+[2026-08-07T14:53:24.368Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T14:53:26.770Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=5, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T14:57:22.766Z] INFO  [SessionStartHook] SessionStartHook invoked (cwd=C:/Users/my/ai-shopify-template-builder)
+[2026-08-07T14:57:23.108Z] INFO  [SessionStartHook] No briefing or reminder generated (skipped or timed out)
+[2026-08-07T14:57:23.953Z] INFO  [UpdateCheck] [trace=c4c7ebb69484340883c7b17ac73ba990] Spawned detached update-check refresh (PID: 4108)
+[2026-08-07T14:57:26.504Z] INFO  [SessionStartHook] SessionStartHook invoked (cwd=C:/Users/my/ai-shopify-template-builder)
+[2026-08-07T14:57:27.295Z] INFO  [SessionStartHook] No briefing or reminder generated (skipped or timed out)
+[2026-08-07T14:57:25.946Z] INFO  [SkillAutoRefresh] [trace=c4c7ebb69484340883c7b17ac73ba990] Refreshed Jolli skills at c:\Users\my\ai-shopify-template-builder for version 0.99.10
+[2026-08-07T14:57:25.950Z] INFO  [StorageFactory] [trace=c4c7ebb69484340883c7b17ac73ba990] StorageFactory.create: storageMode=dual-write, projectPath=C:/Users/my/ai-shopify-template-builder
+[2026-08-07T14:57:27.562Z] INFO  [StorageFactory] [trace=c4c7ebb69484340883c7b17ac73ba990] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T14:57:27.577Z] INFO  [McpServer] [trace=c4c7ebb69484340883c7b17ac73ba990] MCP server connected over stdio (cwd=C:/Users/my/ai-shopify-template-builder)
+[2026-08-07T14:57:28.385Z] INFO  [StorageFactory] [trace=438af6440e9e77e3d429576345783d7b] StorageFactory.create: storageMode=dual-write, projectPath=C:/Users/my/ai-shopify-template-builder
+[2026-08-07T14:57:28.980Z] INFO  [StorageFactory] [trace=438af6440e9e77e3d429576345783d7b] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T14:57:28.992Z] INFO  [McpServer] [trace=438af6440e9e77e3d429576345783d7b] MCP server connected over stdio (cwd=C:/Users/my/ai-shopify-template-builder)
+[2026-08-07T14:59:29.804Z] INFO  [StorageFactory] [trace=811caf73b4e432bfc1e89cd412aaac9a] StorageFactory.create: storageMode=dual-write, projectPath=C:/Users/my/ai-shopify-template-builder
+[2026-08-07T14:59:30.925Z] INFO  [StorageFactory] [trace=811caf73b4e432bfc1e89cd412aaac9a] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-07T14:59:30.939Z] INFO  [McpServer] [trace=811caf73b4e432bfc1e89cd412aaac9a] MCP server connected over stdio (cwd=C:/Users/my/ai-shopify-template-builder)
+[2026-08-07T14:59:33.596Z] INFO  [SessionStartHook] SessionStartHook invoked (cwd=C:/Users/my/ai-shopify-template-builder)
+[2026-08-07T14:59:33.904Z] INFO  [SessionStartHook] No briefing or reminder generated (skipped or timed out)
+[2026-08-07T15:02:08.924Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-08-07T15:02:08.994Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:02:09.177Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-08-07T15:02:09.181Z] INFO  [SidebarWebviewProvider] pushCommits: 1 item(s), mode=merged
+[2026-08-07T15:02:09.753Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"50c8e53b","author":"samiya mahmud"}
+[2026-08-07T15:02:17.834Z] INFO  [cmd] signIn invoked
+[2026-08-07T15:02:17.840Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T15:03:08.782Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:03:54.870Z] INFO  [cmd] signIn invoked
+[2026-08-07T15:03:54.873Z] INFO  [AuthService] Opening browser for sign-in
+[2026-08-07T15:04:01.409Z] INFO  [AuthService] openExternal returned false (user picked Copy or Cancel); preserving nonce for %d ms 300000
+[2026-08-07T15:04:08.831Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:04:48.976Z] INFO  [uriHandler] Received callback vscode://jolli.jollimemory-vscode/auth-callback (2 params)
+[2026-08-07T15:04:51.437Z] INFO  [SessionTracker] Config saved to C:\Users\my\.jolli\jollimemory
+[2026-08-07T15:04:51.447Z] INFO  [AuthService] Sign-in successful
+[2026-08-07T15:04:51.451Z] INFO  [Installer] Checking Jolli Memory status
+[2026-08-07T15:04:52.018Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, worktreeHooks=true, sessions=5, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-07T15:05:08.853Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:06:08.799Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:07:08.827Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:08:08.816Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:09:08.796Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:10:08.796Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:11:08.852Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:12:08.817Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:13:08.857Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:14:08.846Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced
+[2026-08-07T15:15:08.854Z] INFO  [CodexDiscovery] Codex discovery pass: 2 session(s) scanned, 0 advanced

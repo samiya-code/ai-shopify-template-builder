@@ -1,0 +1,21 @@
+{
+	"version": 1,
+	"cursors": {
+		"C:\\Users\\my\\.codex\\sessions\\2026\\08\\07\\rollout-2026-08-07T02-43-55-019fdb9b-9a4e-7f41-8be9-481ea25db055.jsonl": {
+			"transcriptPath": "C:\\Users\\my\\.codex\\sessions\\2026\\08\\07\\rollout-2026-08-07T02-43-55-019fdb9b-9a4e-7f41-8be9-481ea25db055.jsonl",
+			"lineNumber": 14,
+			"updatedAt": "2026-08-07T12:26:40.179Z",
+			"extractors": {
+				"skills": 14
+			}
+		},
+		"C:\\Users\\my\\.codex\\sessions\\2026\\08\\07\\rollout-2026-08-07T02-45-29-019fdb9d-012c-7dd1-85b8-01d13a6644a4.jsonl": {
+			"transcriptPath": "C:\\Users\\my\\.codex\\sessions\\2026\\08\\07\\rollout-2026-08-07T02-45-29-019fdb9d-012c-7dd1-85b8-01d13a6644a4.jsonl",
+			"lineNumber": 29,
+			"updatedAt": "2026-08-07T12:26:40.223Z",
+			"extractors": {
+				"skills": 29
+			}
+		}
+	}
+}
