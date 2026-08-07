@@ -1,0 +1,14 @@
+[
+	{
+		"startedAt": "2026-08-07T15:15:45.907Z",
+		"durationMs": 7285,
+		"triggeredBy": "post-commit",
+		"outcome": "OK",
+		"batches": 1,
+		"ingested": 1,
+		"touchedSlugs": 1,
+		"routeCalls": 1,
+		"reconcileCalls": 1,
+		"topicFailures": []
+	}
+]
